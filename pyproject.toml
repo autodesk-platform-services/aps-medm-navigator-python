@@ -4,8 +4,8 @@ version = "0.1.0"
 description = "APS MEDM Navigator"
 requires-python = ">=3.13"
 dependencies = [
-    "Flask==3.0.0",
-    "requests==2.31.0",
-    "Flask-CORS==4.0.0",
-    "python-dotenv==1.0.0",
+    "Flask==3.1.3",
+    "requests==2.33.0",
+    "Flask-CORS==6.0.0",
+    "python-dotenv==1.2.2",
 ]
